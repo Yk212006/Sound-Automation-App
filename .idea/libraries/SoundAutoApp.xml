@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="SoundAutoApp">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/vosk-model-small-en-in-0.4.zip!/" />
+      <root url="jar://$PROJECT_DIR$/vosk-model-small-en-us-0.15.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,207 @@
+[2025-12-07 18:55:02] Loaded settings.
+[2025-12-07 18:55:07] Worker starting...
+[2025-12-07 18:55:08] Worker started.
+[2025-12-07 18:55:13] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-07 18:55:21] Executed mapping: next rightarrow
+[2025-12-07 18:55:21] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-07 18:55:29] Executed mapping: next rightarrow
+[2025-12-07 18:55:29] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-07 18:55:36] Executed mapping: next rightarrow
+[2025-12-07 18:55:37] Stopped.
+[2025-12-07 18:55:37] Worker stopped.
+[2025-12-07 18:56:40] Not running.
+[2025-12-22 16:32:27] Loaded settings.
+[2025-12-22 16:32:27] Loaded settings.
+[2025-12-22 16:32:28] Loaded settings.
+[2025-12-22 16:32:31] Worker starting...
+[2025-12-22 16:32:32] Already running.
+[2025-12-22 16:32:32] Worker started.
+[2025-12-22 16:32:45] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 16:32:46] Executed mapping: next rightarrow
+[2025-12-22 16:32:56] Stopped.
+[2025-12-22 16:32:56] Worker stopped.
+[2025-12-22 16:33:30] Mappings saved.
+EVENT:MAPPINGS_SAVED
+[2025-12-22 16:33:32] Mappings saved.
+EVENT:MAPPINGS_SAVED
+[2025-12-22 16:33:33] Mappings saved.
+EVENT:MAPPINGS_SAVED
+[2025-12-22 16:34:01] Worker starting...
+[2025-12-22 16:34:01] Worker started.
+[2025-12-22 16:34:12] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 16:34:12] Executed mapping: next rightarrow
+[2025-12-22 16:34:14] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 16:34:15] Executed mapping: next rightarrow
+[2025-12-22 16:34:20] Keyword detected: back
+EVENT:KEYWORD:back
+[2025-12-22 16:34:21] Executed mapping: previous leftarrow
+[2025-12-22 16:35:46] Not running.
+[2025-12-22 16:35:58] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 16:35:59] Executed mapping: next rightarrow
+[2025-12-22 16:36:03] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 16:36:03] Executed mapping: next rightarrow
+[2025-12-22 16:36:11] Keyword detected: back
+EVENT:KEYWORD:back
+[2025-12-22 16:36:12] Executed mapping: previous leftarrow
+[2025-12-22 16:40:35] Not running.
+[2025-12-22 17:09:35] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 17:09:45] Executed mapping: next rightarrow
+[2025-12-22 17:40:36] Keyword detected: next
+EVENT:KEYWORD:next
+[2025-12-22 17:40:44] Executed mapping: next rightarrow
+[2026-01-15 13:24:02] Loaded settings.
+[2026-01-15 13:24:05] Worker starting...
+[2026-01-15 13:24:06] Worker started.
+[2026-01-15 13:24:14] Stopped.
+[2026-01-15 13:24:14] Worker stopped.
+[2026-01-15 13:24:48] Not running.
+[2026-01-15 14:52:18] Loaded settings.
+[2026-01-15 14:52:22] Worker starting...
+[2026-01-15 14:52:24] Worker started.
+[2026-01-15 14:57:20] Stopped.
+[2026-01-15 14:57:20] Worker stopped.
+[2026-01-15 14:58:17] Worker starting...
+[2026-01-15 14:58:18] Worker started.
+[2026-01-15 14:58:19] Loaded settings.
+[2026-01-15 14:58:42] Stopped.
+[2026-01-15 14:58:42] Worker stopped.
+[2026-01-15 14:58:44] Not running.
+[2026-01-15 14:59:01] Loaded settings.
+[2026-01-15 14:59:01] Loaded settings.
+[2026-01-15 14:59:03] Worker starting...
+[2026-01-15 14:59:26] Not running.
+[2026-01-15 14:59:41] Loaded settings.
+[2026-01-15 14:59:41] Loaded settings.
+[2026-01-15 14:59:44] Worker starting...
+[2026-01-15 15:00:00] Not running.
+[2026-01-15 15:01:04] Loaded settings.
+[2026-01-15 15:01:05] Loaded settings.
+[2026-01-15 15:01:07] Worker starting...
+[2026-01-15 15:01:08] Worker started.
+[2026-01-15 15:01:33] Stopped.
+[2026-01-15 15:01:33] Worker stopped.
+[2026-01-15 15:01:41] Not running.
+[2026-01-15 15:02:12] Loaded settings.
+[2026-01-15 15:02:14] Worker starting...
+[2026-01-15 15:02:15] Worker started.
+[2026-01-15 15:02:34] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-15 15:02:35] Executed mapping: next rightarrow
+[2026-01-15 15:02:37] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 15:02:38] Executed mapping: previous leftarrow
+[2026-01-15 15:02:41] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-15 15:02:42] Executed mapping: custom alt+f4
+[2026-01-15 15:08:01] Stopped.
+[2026-01-15 15:08:01] Worker stopped.
+[2026-01-15 15:11:40] Loaded settings.
+[2026-01-15 15:11:45] Worker starting...
+[2026-01-15 15:11:46] Worker started.
+[2026-01-15 15:12:07] Stopped.
+[2026-01-15 15:12:07] Worker stopped.
+[2026-01-15 15:12:49] Loaded settings.
+[2026-01-15 15:12:52] Worker starting...
+[2026-01-15 15:12:53] Worker started.
+[2026-01-15 15:15:20] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-15 15:15:20] Executed mapping: next rightarrow
+[2026-01-15 15:15:23] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 15:15:23] Executed mapping: previous leftarrow
+[2026-01-15 15:15:26] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-15 15:15:27] Executed mapping: custom alt+f4
+[2026-01-15 15:15:30] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-15 15:15:32] Executed mapping: custom alt+f4
+[2026-01-15 15:15:38] Stopped.
+[2026-01-15 15:15:38] Worker stopped.
+[2026-01-15 15:18:29] Loaded settings.
+[2026-01-15 15:18:32] Worker starting...
+[2026-01-15 15:18:33] Worker started.
+[2026-01-15 15:18:52] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-15 15:18:52] Executed mapping: next rightarrow
+[2026-01-15 15:18:54] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 15:18:54] Executed mapping: previous leftarrow
+[2026-01-15 15:18:57] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-15 15:18:57] Executed mapping: custom alt+f4
+[2026-01-15 15:19:00] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-15 15:19:01] Executed mapping: custom alt+f4
+[2026-01-15 15:19:05] Stopped.
+[2026-01-15 15:19:05] Worker stopped.
+[2026-01-15 16:03:26] Loaded settings.
+[2026-01-15 16:04:46] Worker starting...
+[2026-01-15 16:04:46] Worker started.
+[2026-01-15 16:05:12] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-15 16:05:20] Executed mapping: next rightarrow
+[2026-01-15 16:05:21] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-15 16:05:29] Executed mapping: next rightarrow
+[2026-01-15 16:05:29] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 16:05:37] Executed mapping: previous leftarrow
+[2026-01-15 16:05:37] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 16:05:45] Executed mapping: previous leftarrow
+[2026-01-15 16:05:45] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 16:05:54] Executed mapping: previous leftarrow
+[2026-01-15 16:05:54] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-15 16:06:02] Executed mapping: previous leftarrow
+[2026-01-15 16:06:30] Calibrating for 3s (clap once).
+[2026-01-15 16:06:34] Calibrated. suggested=0.02
+[2026-01-15 16:06:40] Stopped.
+[2026-01-15 16:06:40] Worker stopped.
+[2026-01-15 16:06:44] Not running.
+[2026-01-16 15:31:54] Loaded settings.
+[2026-01-16 15:31:56] Worker starting...
+[2026-01-16 15:31:58] Already running.
+[2026-01-16 15:31:58] Worker started.
+[2026-01-16 15:32:18] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-16 15:32:19] Executed mapping: next rightarrow
+[2026-01-16 15:32:21] Keyword detected: next
+EVENT:KEYWORD:next
+[2026-01-16 15:32:21] Executed mapping: next rightarrow
+[2026-01-16 15:32:24] Keyword detected: back
+EVENT:KEYWORD:back
+[2026-01-16 15:32:24] Executed mapping: previous leftarrow
+[2026-01-16 15:32:27] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-16 15:32:27] Executed mapping: custom alt+f4
+[2026-01-16 15:32:30] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-16 15:32:31] Executed mapping: custom alt+f4
+[2026-01-16 15:32:33] Keyword detected: close
+EVENT:KEYWORD:close
+[2026-01-16 15:32:41] Executed mapping: custom alt+f4
+[2026-01-16 15:32:46] Stopped.
+[2026-01-16 15:32:46] Worker stopped.
+[2026-01-16 15:39:29] Not running.
+[2026-01-16 15:43:01] Loaded settings.
+[2026-01-16 15:43:09] Worker starting...
+[2026-01-16 15:43:11] Worker started.
+[2026-01-16 15:43:15] Stopped.
+[2026-01-16 15:43:15] Worker stopped.
+[2026-06-18 18:53:10] Loaded settings.
+[2026-06-18 18:53:19] Worker starting...
+[2026-06-18 18:53:20] Worker started.
+[2026-06-18 18:54:06] Stopped.
+[2026-06-18 18:54:06] Worker stopped.
+[2026-06-18 18:54:11] Not running.
